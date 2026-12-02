@@ -67,4 +67,7 @@ SSAFY에서 학습한 Python과 Web, Algorithm, Django 내용을 정리한 저�
 
 ### vue.js
 - [Day 01 - Vue](vue_study/md/day_01/vue.md)
-- [Day 02 - Basic_Systax](vue_study/md/day_02/basic_systax_01.md)
+- [Day 02 - Basic_Systax_01](vue_study/md/day_02/basic_systax_01.md)
+- [Day 02 - Basic_Systax_02](vue_study/md/day_02/basic_systax_02.md)
+- [Day 03 - SFC](vue_study/md/day_03/sfc.md)
+- [Day 04 - Component State Flow](vue_study/md/day_04/CompoenetStateFlow.md)
