@@ -72,3 +72,4 @@ SSAFY에서 학습한 Python과 Web, Algorithm, Django 내용을 정리한 저�
 - [Day 03 - SFC](vue_study/md/day_03/sfc.md)
 - [Day 04 - Component State Flow](vue_study/md/day_04/ComponentStateFlow.md)
 - [Day 05 - Vue Router](vue_study/md/day_05/router.md)
+- [Day 06 - State Management](vue_study/md/day_06/stateManagement.md)
