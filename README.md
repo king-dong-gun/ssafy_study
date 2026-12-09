@@ -74,4 +74,5 @@ SSAFY에서 학습한 Python과 Web, Algorithm, Django 내용을 정리한 저�
 - [Day 05 - Vue Router](vue_study/md/day_05/router.md)
 - [Day 06 - State Management](vue_study/md/day_06/stateManagement.md)
 - [Day 07 - Vue with DRF_01 CORS Article CR](vue_study/md/day_07/vueWithDrf_01.md)
-- [Day 07 - Vue with DRF_02 Auth Article UD](vue_study/md/day_08/vueWithDrf_02.md)
+- [Day 08 - Vue with DRF_02 Auth Article UD](vue_study/md/day_08/vueWithDrf_02.md)
+- [Day 08 - Vue with DRF_03 Auth Article Custom_User](vue_study/md/day_08/vueWithDrf_03.md)
