@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lifecycle Hooks with Cat API</title>
+</head>
+<body>
+<div id="app">
+    <button @click="getCatImage('버튼 클릭')">냥냥펀치</button>
+    <div v-if="imgUrl">
+        <img :src="imgUrl" alt="랜덤 고양이 이미지" width="300">
+    </div>
+</div>
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script>
+    const { createApp, ref, onMounted } = Vue
+
+    const app = createApp({
+        setup() {
+            const API_URL = 'https://api.thecatapi.com/v1/images/search'
+
+            const imgUrl = ref(null)
+
+            const getCatImage = function (from) {
+                console.log(`[${from}] 고양이 요청 보냄`)
+                axios({
+                    method: 'get',
+                    url: API_URL
+                })
+                    .then((response) => {
+                        imgUrl.value = response.data[0].url
+                        console.log('응답 받음:', imgUrl.value)
+                    })
+                    .catch((error) => {
+                        console.log('실패했다옹', error)
+                    })
+            }
+
+            onMounted(() => {
+                console.log('mounted')
+                getCatImage('onMounted')
+            })
+
+            return { imgUrl, getCatImage }
+        }
+    })
+
+    app.mount('#app')
+</script>
+</body>
+</html>
